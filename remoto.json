@@ -1,8 +1,8 @@
 {
   "_como_usar": "Archivo que lee De Cerca cada 6 horas. categorias: palabras que se SUMAN en cada compu (las que el usuario borró no vuelven). ultimaVersion: muestra el aviso de versión nueva. versionMinima: las versiones más viejas dejan de monitorear hasta actualizar. ayuda: cada cuántos días aparece la ventana de colaborar.",
-  "ultimaVersion": "0.3.2",
+  "ultimaVersion": "0.3.3",
   "versionMinima": "0.3.1",
-  "mensajeActualizacion": null,
+  "mensajeActualizacion": "Ahora podés vincular el teléfono de más de un hijo, elegir cada aviso para chats, grupos o canales, y no permitir canales.",
   "categorias": {
     "consumos": [
       "alcohol",
